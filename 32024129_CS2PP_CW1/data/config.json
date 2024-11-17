@@ -1,0 +1,8 @@
+{
+  "data_path": "./data/cardata_modified.csv",
+  "tournament_name": "Fuel Efficiency Championship",
+  "nteams": 16,
+  "default_low": 50000,
+  "default_high": 200000,
+  "default_incr": 10000
+}
